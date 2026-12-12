@@ -270,6 +270,11 @@
   .creds ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
   .creds li{position:relative;padding-inline-start:18px;font-size:14.5px;line-height:1.55}
   .creds li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+
+  /* ---------- clinic video ---------- */
+  .clinic-video{max-width:360px;margin:0 auto}
+  .clinic-video video{width:100%;display:block;border-radius:var(--radius);box-shadow:var(--shadow);background:#000}
+  .clinic-video figcaption{margin-top:12px;text-align:center;color:var(--muted)}
 </style>
 </head>
 <body id="top">
@@ -384,6 +389,20 @@
     </div>
   </section>
 
+
+
+  <!-- CLINIC VIDEO -->
+  <section aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="video-title">تعرف على العيادة</h2>
+      </div>
+      <figure class="clinic-video">
+        <video controls playsinline preload="metadata" poster="assets/image.jpeg" src="assets/clinic-video.mp4"></video>
+        <figcaption>جولة سريعة: خدمات العيادة ومواعيدها وطريقة الحجز</figcaption>
+      </figure>
+    </div>
+  </section>
 
   <!-- VACCINES -->
   <section aria-labelledby="vaccines-title">
