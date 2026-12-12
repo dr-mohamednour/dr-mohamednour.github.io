@@ -459,73 +459,108 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="vaccines-title">التطعيمات الإضافية</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
-        <p>تطعيمات إضافية متاحة في العيادة، بمواعيدها وأسعار الجرعة.</p>
+        <p>اختار عمر طفلك، وهيظهرلك التطعيمات المناسبة لعمره: اسمها وسعر الجرعة وفايدتها ومواعيد جرعاتها والجرعة المنشطة وملاحظات مهمة عنها.</p>
       </div>
-      <div class="vax-scroll">
-        <table class="vax-table">
-          <thead>
-            <tr><th>التطعيم</th><th>بيعمل إيه</th><th>المعاد</th><th>سعر الجرعة</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="vax-name">تطعيم الروتا<span class="vax-brand">Rotarix (الأشهر)</span></td>
-              <td rowspan="2">الحماية من النزلات المعوية بسبب فيروس الروتا</td>
-              <td>جرعتين: عند شهرين و٤ شهور</td>
-              <td class="vax-price">646 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم الروتا<span class="vax-brand">Rotateq</span></td>
-              <td>٣ جرعات: عند ٢ و٤ و٦ شهور</td>
-              <td class="vax-price">631 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم المكورات الرئوية<span class="vax-brand">Prevenar 13</span></td>
-              <td rowspan="2">الحماية من الالتهابات الرئوية والتهابات المخ والأذن الوسطى</td>
-              <td rowspan="2">٣ جرعات عند ٢ و٤ و٦ شهور، وجرعة منشطة من ١٢ إلى ١٨ شهر</td>
-              <td class="vax-price">1125 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم المكورات الرئوية<span class="vax-brand">Synflorix</span></td>
-              <td class="vax-price">692 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم الجديري المائي<span class="vax-brand">Varivax / Varilrix</span></td>
-              <td>الوقاية من عدوى فيروس الجديري المائي</td>
-              <td>جرعتين: الأولى من ١٢ إلى ١٨ شهر، والثانية من ٤ إلى ٦ سنوات</td>
-              <td class="vax-price">1340 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم الالتهاب الكبدي الفيروسي أ<span class="vax-brand">Havrix 720 I.U</span></td>
-              <td>الوقاية من الالتهاب الكبدي الذي يسببه فيروس أ</td>
-              <td>جرعتين بعد عمر سنة، بين الجرعتين من ٦ شهور إلى ٥ سنوات</td>
-              <td class="vax-price">578 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم الالتهاب السحائي<span class="vax-brand">Nimenrix</span></td>
-              <td>الوقاية من الحمى الشوكية والتهابات المخ والحبل الشوكي</td>
-              <td>من ٦ أسابيع إلى ٦ شهور: جرعتين بينهم شهرين، وجرعة إضافية عند سنة<br>من ٦ شهور لسنة: جرعة واحدة وجرعة إضافية عند سنة<br>فوق السنة: جرعة واحدة ولا تكرر</td>
-              <td class="vax-price">1275 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم الأنفلونزا الموسمية<span class="vax-brand">Vaxigrip tetra</span></td>
-              <td rowspan="2">الوقاية من الأنفلونزا الموسمية</td>
-              <td rowspan="2">من عمر ٦ شهور — أول مرة: جرعتين بينهم شهر، وبعد كده جرعة واحدة سنويًا</td>
-              <td class="vax-price">370 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم الأنفلونزا الموسمية<span class="vax-brand">Influvac tetra</span></td>
-              <td class="vax-price">350 جنيه</td>
-            </tr>
-            <tr>
-              <td class="vax-name">تطعيم فيروس الورم الحليمي البشري<span class="vax-brand">Cervarix</span></td>
-              <td>الوقاية من الفيروس المسبب لأكثر من ٧٠٪ من سرطان عنق الرحم عند البنات</td>
-              <td>من عمر ٨ إلى ٢٥ سنة: ٣ جرعات، بين كل جرعة والثانية شهرين</td>
-              <td class="vax-price">600 جنيه</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <style>
+        .vax-ages{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+        .vax-age-btn{border:1.5px solid var(--teal);background:#fff;color:var(--teal-dark);border-radius:999px;padding:8px 18px;font:inherit;font-weight:700;cursor:pointer}
+        .vax-age-btn.active{background:var(--teal);color:#fff}
+        .vax-cards{display:grid;gap:14px}
+        .vax-card{background:var(--mint-2);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+        .vax-card h3{margin:0 0 6px;color:var(--ink);font-size:1.12rem}
+        .vax-card .vax-brands{margin:0 0 10px;font-weight:700;color:var(--teal-dark)}
+        .vax-card p{margin:5px 0;color:var(--ink)}
+        .vax-card .vax-label{font-weight:800;color:var(--teal-dark)}
+        .vax-card .vax-note{background:#fff;border:1px dashed var(--teal);border-radius:12px;padding:9px 12px;margin-top:10px}
+      </style>
+      <div class="vax-ages" id="vax-ages" role="tablist" aria-label="عمر الطفل"></div>
+      <div class="vax-cards" id="vax-cards"></div>
       <p class="advice-note">الأسعار قابلة للتغيير، وبتختلف حسب توفر التطعيم في السوق. اسأل العيادة عن سعر الجرعة قبل ما تيجي.</p>
+      <script>
+      (function(){
+        var ROTA_NOTE='يتاخد في نفس يوم التطعيمات الإجبارية (شهرين و٤ شهور) أو بفاصل ١٤ يوم على الأقل منها. ولو بدأنا بنوع نكمل بيه، مينفعش نغير لنوع تاني.';
+        var PNEUMO_CATCH='لو الطفل كمل ٦ شهور ومخدش أي جرعة: ياخد ٣ جرعات بين كل واحدة والتانية شهرين، والجرعة المنشطة في وقتها. أكبر من سنة وأقل من سنتين: جرعتين بس بفاصل شهرين. أكبر من سنتين وأقل من ٥ سنين: جرعة واحدة بس.';
+        var VARI_NOTE='ممنوع إعطاء بروفين أو أسبرين بعد التطعيم نهائيًا. ولازم فاصل شهر على الأقل بينه وبين أي تطعيم حي تاني (زي تطعيم السنة والسنة ونص MMR، ونقط شلل الأطفال).';
+        var MENINGO_NOTE='التطعيم القديم اسمه Mencevax: بيتاخد حقنة عضل من عمر سنتين، وبيدي مناعة من سنتين لثلاثة، علشان كده بيتكرر كل سنتين. وحاليًا بيتاخد في المدارس في مصر في أول سنة من كل مرحلة، زي KG1 وأولى ابتدائي.';
+        var FLU_NOTE='الطفل في كل الأعمار ياخد الحقنة كاملة.';
+        var rota={name:'تطعيم الروتا',brands:'Rotarix (الأشهر) — 646 جنيه للجرعة · Rotateq — 631 جنيه للجرعة',benefit:'الحماية من النزلات المعوية بسبب فيروس الروتا',note:ROTA_NOTE};
+        var pneumo={name:'تطعيم المكورات الرئوية',brands:'Prevenar 13 — 1125 جنيه للجرعة · Synflorix — 692 جنيه للجرعة',benefit:'الحماية من الالتهابات الرئوية والتهابات المخ والأذن الوسطى'};
+        var meningo={name:'تطعيم الالتهاب السحائي',brands:'Nimenrix — 1275 جنيه للجرعة',benefit:'الوقاية من الحمى الشوكية والتهابات المخ والحبل الشوكي',note:MENINGO_NOTE};
+        var vari={name:'تطعيم الجديري المائي',brands:'Varivax / Varilrix — 1340 جنيه للجرعة',benefit:'الوقاية من عدوى فيروس الجديري المائي',note:VARI_NOTE};
+        var hepa={name:'تطعيم الالتهاب الكبدي الفيروسي أ',brands:'Havrix 720 I.U — 578 جنيه للجرعة',benefit:'الوقاية من الالتهاب الكبدي الذي يسببه فيروس أ'};
+        var flu={name:'تطعيم الأنفلونزا الموسمية',brands:'Vaxigrip tetra — 370 جنيه للجرعة · Influvac tetra — 350 جنيه للجرعة',benefit:'الوقاية من الأنفلونزا الموسمية',note:FLU_NOTE};
+        function card(v,dose,booster,note){
+          var c={name:v.name,brands:v.brands,benefit:v.benefit,dose:dose,booster:booster};
+          c.note=note||v.note||'';
+          return c;
+        }
+        var AGES=[
+          {label:'شهرين',cards:[
+            card(rota,'الجرعة الأولى. Rotarix: جرعتين عند شهرين و٤ شهور. Rotateq: ٣ جرعات عند ٢ و٤ و٦ شهور.','مفيش جرعة منشطة — الجرعات الأساسية بس.'),
+            card(pneumo,'الجرعة الأولى من ٣ جرعات عند ٢ و٤ و٦ شهور.','جرعة منشطة من ١٢ إلى ١٨ شهر.'),
+            card(meningo,'يبدأ من عمر ٦ أسابيع: الجرعة الأولى من جرعتين بينهم شهرين.','جرعة إضافية عند عمر سنة.')
+          ]},
+          {label:'٤ شهور',cards:[
+            card(rota,'الجرعة الثانية. Rotarix: دي آخر جرعة. Rotateq: فاضل جرعة ثالثة عند ٦ شهور.','مفيش جرعة منشطة — الجرعات الأساسية بس.'),
+            card(pneumo,'الجرعة الثانية من ٣ جرعات، والثالثة عند ٦ شهور.','جرعة منشطة من ١٢ إلى ١٨ شهر.'),
+            card(meningo,'الجرعة الثانية لو بدأ عند شهرين (بين الجرعتين شهرين).','جرعة إضافية عند عمر سنة.')
+          ]},
+          {label:'٦ شهور',cards:[
+            card(rota,'Rotateq: الجرعة الثالثة والأخيرة. أما Rotarix فبيكون خلص عند ٤ شهور.','مفيش جرعة منشطة — الجرعات الأساسية بس.'),
+            card(pneumo,'الجرعة الثالثة والأخيرة من الجرعات الأساسية.','جرعة منشطة من ١٢ إلى ١٨ شهر.',PNEUMO_CATCH),
+            card(flu,'يبدأ من عمر ٦ شهور. لو أول مرة الطفل ياخده: جرعتين بينهم شهر.','بعد كده جرعة واحدة كل سنة.'),
+            card(meningo,'لو لسه مبدأش: من ٦ شهور لسنة بياخد جرعة واحدة دلوقتي.','جرعة إضافية عند عمر سنة.')
+          ]},
+          {label:'سنة',cards:[
+            card(pneumo,'لو مخدش الجرعة المنشطة لسه، ده معادها.','الجرعة المنشطة من ١٢ إلى ١٨ شهر.',PNEUMO_CATCH),
+            card(vari,'الجرعة الأولى، وبتتاخد من ١٢ إلى ١٨ شهر.','الجرعة الثانية من ٤ إلى ٦ سنوات.'),
+            card(hepa,'الجرعة الأولى، وبتتاخد بعد عمر سنة.','الجرعة الثانية بعد ٦ شهور على الأقل، وممكن لحد ٥ سنوات.'),
+            card(meningo,'لو بدأ قبل السنة: دي الجرعة الإضافية. ولو فوق السنة ومخدهوش خالص: جرعة واحدة ولا تكرر.','مفيش منشطة بعد كده.'),
+            card(flu,'جرعة واحدة كل سنة (لو أول مرة: جرعتين بينهم شهر).','بيتكرر كل سنة.')
+          ]},
+          {label:'سنة ونص',cards:[
+            card(pneumo,'الجرعة المنشطة، وآخر معاد ليها ١٨ شهر.','دي آخر جرعة.',PNEUMO_CATCH),
+            card(vari,'الجرعة الأولى، وآخر معاد ليها ١٨ شهر.','الجرعة الثانية من ٤ إلى ٦ سنوات.'),
+            card(hepa,'الجرعة الثانية لو الأولى اتاخدت عند عمر سنة (بين الجرعتين من ٦ شهور إلى ٥ سنوات).','مفيش منشطة بعد الجرعتين.'),
+            card(flu,'جرعة واحدة كل سنة (لو أول مرة: جرعتين بينهم شهر).','بيتكرر كل سنة.')
+          ]},
+          {label:'٤ – ٦ سنين',cards:[
+            card(vari,'الجرعة الثانية والأخيرة، من ٤ إلى ٦ سنوات.','مفيش منشطة بعدها.'),
+            card(flu,'جرعة واحدة كل سنة.','بيتكرر كل سنة.'),
+            card(meningo,'لو مخدش التطعيم قبل كده: جرعة واحدة ولا تكرر.','مفيش منشطة بعدها.')
+          ]},
+          {label:'٨ سنين وأكبر',cards:[
+            card({name:'تطعيم فيروس الورم الحليمي البشري',brands:'Cervarix — 600 جنيه للجرعة',benefit:'الوقاية من الفيروس المسبب لأكثر من ٧٠٪ من سرطان عنق الرحم عند البنات'},'من عمر ٨ إلى ٢٥ سنة: ٣ جرعات، بين كل جرعة والتانية شهرين.','مفيش منشطة بعد الجرعات الثلاثة.'),
+            card(flu,'جرعة واحدة كل سنة.','بيتكرر كل سنة.'),
+            card(hepa,'لو مخدهوش قبل كده: جرعتين بينهم من ٦ شهور إلى ٥ سنوات.','مفيش منشطة بعد الجرعتين.')
+          ]}
+        ];
+        var agesEl=document.getElementById('vax-ages');
+        var cardsEl=document.getElementById('vax-cards');
+        function render(i){
+          var btns=agesEl.children;
+          for(var b=0;b<btns.length;b++){btns[b].classList.toggle('active',b===i);}
+          var html='';
+          AGES[i].cards.forEach(function(c){
+            html+='<article class="vax-card"><h3>'+c.name+'</h3>'
+              +'<p class="vax-brands">'+c.brands+'</p>'
+              +'<p><span class="vax-label">فايدته:</span> '+c.benefit+'</p>'
+              +'<p><span class="vax-label">الجرعة في العمر ده:</span> '+c.dose+'</p>'
+              +'<p><span class="vax-label">الجرعة المنشطة:</span> '+c.booster+'</p>'
+              +(c.note?'<p class="vax-note"><span class="vax-label">ملاحظة:</span> '+c.note+'</p>':'')
+              +'</article>';
+          });
+          cardsEl.innerHTML=html;
+        }
+        AGES.forEach(function(a,i){
+          var btn=document.createElement('button');
+          btn.type='button';btn.className='vax-age-btn';btn.textContent=a.label;
+          btn.addEventListener('click',function(){render(i);});
+          agesEl.appendChild(btn);
+        });
+        render(0);
+      })();
+      </script>
     </div>
   </section>
 
