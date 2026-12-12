@@ -52,7 +52,9 @@
     border-bottom:1px solid var(--line);
   }
   .header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px}
-  .brand{display:flex;flex-direction:column;line-height:1.3}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand-logo{width:38px;height:38px;flex:none;border-radius:50%}
+  .brand-text{display:flex;flex-direction:column;line-height:1.3}
   .brand-name{font-weight:800;font-size:19px}
   .brand-sub{font-size:12.5px;color:var(--muted);font-weight:600}
 
@@ -88,14 +90,20 @@
     font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:999px;
   }
   .dot{width:8px;height:8px;border-radius:50%;background:#1aa88f;box-shadow:0 0 0 4px rgba(26,168,143,.15)}
-  .hero h1{font-size:clamp(30px,7.4vw,46px);margin:16px 0 10px}
-  .hero .lead{font-size:clamp(17px,4.4vw,20px);font-weight:600;color:var(--teal);margin-bottom:10px}
-  .hero .intro{color:var(--muted);font-size:16.5px;max-width:46ch}
+  .hero-title-row{display:flex;align-items:center;gap:14px;margin:18px 0 0}
+  .hero-logo{width:62px;height:62px;flex:none;border-radius:50%}
+  .hero-title-text{min-width:0}
+  .hero h1{font-size:clamp(28px,7vw,44px);margin:0 0 6px}
+  .hero .lead{font-size:clamp(16px,4.2vw,19px);font-weight:600;color:var(--teal);margin:0}
+  .hero .intro{color:var(--muted);font-size:16.5px;max-width:46ch;margin-top:14px}
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
   .hero-actions .btn{flex:1 1 auto;min-width:150px}
 
+  .hero-photo{margin:4px auto 0;max-width:430px;width:100%}
+  .hero-photo img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+
   .facts{
-    display:grid;gap:10px;margin-top:26px;
+    display:grid;gap:10px;margin-top:30px;
     background:#fff;border:1px solid var(--line);border-radius:var(--radius);
     padding:16px 18px;box-shadow:var(--shadow-sm);
   }
@@ -200,9 +208,12 @@
     body{font-size:18px}
     section{padding:64px 0}
     .hero{padding:56px 0 44px}
-    .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
-    .facts{margin-top:0}
+    .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}
+    .hero-photo{margin:0;max-width:none}
+    .hero-logo{width:76px;height:76px}
+    .facts{margin-top:36px;grid-template-columns:repeat(3,1fr);gap:16px 24px;padding:20px 24px}
     .cards{grid-template-columns:repeat(2,1fr);gap:18px}
+    .card:nth-child(5){grid-column:1/-1;width:calc(50% - 9px);justify-self:center}
     .hours-grid{grid-template-columns:1.2fr 1fr;gap:18px}
     .map-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:32px}
     .map-frame{aspect-ratio:16/10}
@@ -210,7 +221,10 @@
     .site-footer{padding-bottom:34px}
   }
   @media (min-width:980px){
-    .cards{grid-template-columns:repeat(4,1fr)}
+    .cards{grid-template-columns:repeat(6,1fr);gap:18px}
+    .card{grid-column:span 2}
+    .card:nth-child(4){grid-column:2/span 2}
+    .card:nth-child(5){grid-column:4/span 2;width:auto;justify-self:stretch}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important;scroll-behavior:auto !important}
@@ -222,8 +236,11 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="عيادة د. محمد نور">
-      <span class="brand-name">عيادة د. محمد نور</span>
-      <span class="brand-sub">طب الأطفال وحديثي الولادة</span>
+      <img class="brand-logo" src="assets/logo.png" alt="" width="38" height="38" decoding="async">
+      <span class="brand-text">
+        <span class="brand-name">عيادة د. محمد نور</span>
+        <span class="brand-sub">طب الأطفال وحديثي الولادة</span>
+      </span>
     </a>
     <a class="btn btn-primary btn-sm" href="https://tabeeb-hub.com/c/drmohamed-nour">احجز ميعاد</a>
   </div>
@@ -234,10 +251,15 @@
   <!-- HERO -->
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
-      <div>
+      <div class="hero-text">
         <span class="eyebrow"><span class="dot" aria-hidden="true"></span> كفر قورص – مركز أشمون – المنوفية</span>
-        <h1 id="hero-title">عيادة د. محمد نور</h1>
-        <p class="lead">طب الأطفال وحديثي الولادة</p>
+        <div class="hero-title-row">
+          <img class="hero-logo" src="assets/logo.png" alt="" width="62" height="62" decoding="async">
+          <div class="hero-title-text">
+            <h1 id="hero-title">عيادة د. محمد نور</h1>
+            <p class="lead">طب الأطفال وحديثي الولادة</p>
+          </div>
+        </div>
         <p class="intro">كشف الأطفال وحديثي الولادة، متابعة المولود الجديد، التطعيمات، ومتابعة النمو. الحجز متاح أونلاين في أي وقت.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://tabeeb-hub.com/c/drmohamed-nour">
@@ -251,6 +273,15 @@
         </div>
       </div>
 
+      <figure class="hero-photo">
+        <img src="assets/doctor-720.jpg"
+             srcset="assets/doctor-360.jpg 360w, assets/doctor-720.jpg 720w"
+             sizes="(min-width:720px) 440px, 92vw"
+             alt="د. محمد نور" width="720" height="574" fetchpriority="high" decoding="async">
+      </figure>
+    </div>
+
+    <div class="wrap">
       <div class="facts" aria-label="ملخص سريع">
         <div class="fact">
           <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
@@ -295,6 +326,11 @@
           <div class="ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 2.5 4-5"/></svg></div>
           <h3>متابعة النمو</h3>
           <p>قياس ومتابعة النمو والوزن والطول مع كل زيارة.</p>
+        </article>
+        <article class="card">
+          <div class="ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v9"/><path d="M12 12.5c-1.5 0-2.4-.9-3.2-2-.6-.9-1.6-1.3-2.4-.6-1.2 1-1.7 3-1.7 5 0 2.3 1.2 3.8 3 3.8 1.8 0 2.7-1.2 2.7-2.8"/><path d="M12 12.5c1.5 0 2.4-.9 3.2-2 .6-.9 1.6-1.3 2.4-.6 1.2 1 1.7 3 1.7 5 0 2.3-1.2 3.8-3 3.8-1.8 0-2.7-1.2-2.7-2.8"/></svg></div>
+          <h3>أمراض الصدر والحساسية</h3>
+          <p>كشف ومتابعة حالات الصدر والحساسية عند الأطفال.</p>
         </article>
       </div>
     </div>
