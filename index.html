@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة د. محمد نور | طب الأطفال وحديثي الولادة – كفر قورص، أشمون</title>
+<meta name="description" content="عيادة د. محمد نور، طب الأطفال وحديثي الولادة، كفر قورص – مركز أشمون – المنوفية. يوميًا من 4 م إلى 12 م. الكشف 200 جنيه والمتابعة مجانًا. احجز ميعادك أونلاين.">
+<meta name="theme-color" content="#0b6e63">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="عيادة د. محمد نور | طب الأطفال وحديثي الولادة">
+<meta property="og:description" content="كفر قورص – مركز أشمون – المنوفية. يوميًا من 4 م إلى 12 م. الكشف 200 جنيه والمتابعة مجانًا.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b6e63'/%3E%3Ctext x='32' y='45' font-family='Tahoma,Arial' font-size='34' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3E%D9%86%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f2b2d;
+    --muted:#4d6b6c;
+    --teal:#0b6e63;
+    --teal-dark:#07564d;
+    --mint:#e7f4f0;
+    --mint-2:#f3faf8;
+    --line:#d6e8e3;
+    --white:#fff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(9,58,52,.08);
+    --shadow-sm:0 4px 14px rgba(9,58,52,.07);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"Cairo","Segoe UI",Tahoma,"Geeza Pro",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.75;
+    font-size:17px;
+  }
+  a{color:inherit;text-decoration:none}
+  img,svg{max-width:100%}
+  .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{margin:0;line-height:1.35;font-weight:800;letter-spacing:-.2px}
+  p{margin:0}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(180%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 20px}
+  .brand{display:flex;flex-direction:column;line-height:1.3}
+  .brand-name{font-weight:800;font-size:19px}
+  .brand-sub{font-size:12.5px;color:var(--muted);font-weight:600}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    font-family:inherit;font-size:16px;font-weight:700;
+    padding:13px 22px;border-radius:999px;border:1.5px solid transparent;
+    cursor:pointer;transition:transform .15s ease, background .15s ease, box-shadow .15s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 8px 20px rgba(11,110,99,.22)}
+  .btn-primary:hover{background:var(--teal-dark)}
+  .btn-ghost{background:#fff;color:var(--teal);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--mint-2);border-color:#bcdcd4}
+  .btn-sm{padding:10px 18px;font-size:15px}
+  .btn-block{width:100%}
+  .btn .ico{width:20px;height:20px;flex:none}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 420px at 85% -10%, #d8efe8 0%, rgba(216,239,232,0) 60%),
+      linear-gradient(180deg,var(--mint-2) 0%,#fff 100%);
+    padding:34px 0 28px;
+  }
+  .hero-grid{display:grid;gap:26px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);color:var(--teal);
+    font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:999px;
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:#1aa88f;box-shadow:0 0 0 4px rgba(26,168,143,.15)}
+  .hero h1{font-size:clamp(30px,7.4vw,46px);margin:16px 0 10px}
+  .hero .lead{font-size:clamp(17px,4.4vw,20px);font-weight:600;color:var(--teal);margin-bottom:10px}
+  .hero .intro{color:var(--muted);font-size:16.5px;max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .hero-actions .btn{flex:1 1 auto;min-width:150px}
+
+  .facts{
+    display:grid;gap:10px;margin-top:26px;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px 18px;box-shadow:var(--shadow-sm);
+  }
+  .fact{display:flex;align-items:flex-start;gap:12px;font-size:15.5px}
+  .fact .ico{width:22px;height:22px;flex:none;color:var(--teal);margin-top:2px}
+  .fact b{font-weight:700}
+  .fact span{color:var(--muted)}
+
+  /* ---------- sections ---------- */
+  section{padding:46px 0}
+  .sec-head{margin-bottom:26px}
+  .sec-head h2{font-size:clamp(23px,5.6vw,31px)}
+  .sec-head p{color:var(--muted);margin-top:8px;font-size:16px}
+
+  .cards{display:grid;gap:14px;grid-template-columns:1fr}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;box-shadow:var(--shadow-sm);
+  }
+  .card h3{font-size:17.5px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15.5px}
+  .card .ico-wrap{
+    width:44px;height:44px;border-radius:14px;background:var(--mint);
+    display:grid;place-items:center;color:var(--teal);margin-bottom:14px;
+  }
+  .card .ico-wrap svg{width:24px;height:24px}
+
+  /* hours */
+  .hours{background:var(--mint-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .hours-grid{display:grid;gap:14px}
+  .hours-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:6px;
+  }
+  .hours-label{font-size:14px;color:var(--muted);font-weight:600}
+  .hours-value{font-size:clamp(26px,6.4vw,34px);font-weight:800;color:var(--teal);line-height:1.3}
+  .hours-note{font-size:14.5px;color:var(--muted)}
+  .price-card{display:flex;flex-direction:column;justify-content:center}
+  .price-row{display:flex;align-items:baseline;gap:8px}
+  .price-num{font-size:clamp(26px,6.4vw,34px);font-weight:800;color:var(--ink)}
+  .price-cur{font-size:16px;font-weight:700;color:var(--muted)}
+  .free-badge{
+    display:inline-flex;align-items:center;gap:6px;align-self:flex-start;
+    background:var(--mint);color:var(--teal-dark);font-weight:700;font-size:14px;
+    padding:6px 12px;border-radius:999px;margin-top:4px;
+  }
+
+  /* booking band */
+  .book-band{background:var(--teal);color:#fff}
+  .book-band h2{color:#fff}
+  .book-band p{color:#cdeae4}
+  .book-band .btn-ghost{background:#fff;border-color:#fff;color:var(--teal)}
+  .book-band .btn-wa{background:#1fa855;color:#fff;border-color:#1fa855}
+  .book-band .btn-wa:hover{background:#178a45}
+  .band-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .band-actions .btn{flex:1 1 200px}
+
+  /* map */
+  .map-grid{display:grid;gap:18px}
+  .map-frame{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);background:var(--mint);
+    aspect-ratio:4/3;width:100%;
+  }
+  .map-frame iframe{width:100%;height:100%;border:0;display:block}
+  .addr{display:flex;gap:12px;align-items:flex-start}
+  .addr .ico{width:24px;height:24px;color:var(--teal);flex:none;margin-top:3px}
+  .addr b{display:block;font-size:17px;margin-bottom:2px}
+  .addr span{color:var(--muted);font-size:15.5px}
+  .contact-list{display:grid;gap:10px;margin-top:20px}
+  .contact-item{
+    display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);
+    border-radius:14px;background:#fff;font-weight:700;transition:border-color .15s ease,background .15s ease;
+  }
+  .contact-item:hover{border-color:#bcdcd4;background:var(--mint-2)}
+  .contact-item .ico{width:22px;height:22px;color:var(--teal);flex:none}
+  .contact-item small{display:block;font-weight:600;color:var(--muted);font-size:13px}
+
+  /* footer */
+  .site-footer{background:#0d2f2c;color:#a9c8c3;padding:34px 0 96px;font-size:14.5px}
+  .foot-top{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center}
+  .foot-name{color:#fff;font-weight:800;font-size:17px}
+  .foot-links{display:flex;gap:18px;flex-wrap:wrap}
+  .foot-links a:hover{color:#fff}
+  .foot-note{margin-top:14px;color:#7fa39d;font-size:13.5px}
+
+  /* mobile action bar */
+  .mobile-bar{
+    position:fixed;inset-inline:0;bottom:0;z-index:60;
+    display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:1px;
+    background:var(--line);border-top:1px solid var(--line);
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  .mobile-bar a{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    background:#fff;padding:9px 4px 10px;font-size:12.5px;font-weight:700;color:var(--ink);
+  }
+  .mobile-bar a svg{width:21px;height:21px}
+  .mobile-bar a.primary{background:var(--teal);color:#fff}
+
+  @media (min-width:720px){
+    body{font-size:18px}
+    section{padding:64px 0}
+    .hero{padding:56px 0 44px}
+    .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
+    .facts{margin-top:0}
+    .cards{grid-template-columns:repeat(2,1fr);gap:18px}
+    .hours-grid{grid-template-columns:1.2fr 1fr;gap:18px}
+    .map-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:32px}
+    .map-frame{aspect-ratio:16/10}
+    .mobile-bar{display:none}
+    .site-footer{padding-bottom:34px}
+  }
+  @media (min-width:980px){
+    .cards{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="عيادة د. محمد نور">
+      <span class="brand-name">عيادة د. محمد نور</span>
+      <span class="brand-sub">طب الأطفال وحديثي الولادة</span>
+    </a>
+    <a class="btn btn-primary btn-sm" href="https://tabeeb-hub.com/c/drmohamed-nour">احجز ميعاد</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span> كفر قورص – مركز أشمون – المنوفية</span>
+        <h1 id="hero-title">عيادة د. محمد نور</h1>
+        <p class="lead">طب الأطفال وحديثي الولادة</p>
+        <p class="intro">كشف الأطفال وحديثي الولادة، متابعة المولود الجديد، التطعيمات، ومتابعة النمو. الحجز متاح أونلاين في أي وقت.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://tabeeb-hub.com/c/drmohamed-nour">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M8 3v3M16 3v3M3 10h18"/><path d="M9 15l2 2 4-4"/></svg>
+            احجز ميعاد
+          </a>
+          <a class="btn btn-ghost" href="https://wa.me/201122255229">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.33c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.07 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            واتساب العيادة
+          </a>
+        </div>
+      </div>
+
+      <div class="facts" aria-label="ملخص سريع">
+        <div class="fact">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+          <div><b>يوميًا من 4 م إلى 12 م</b><br><span>طول أيام الأسبوع</span></div>
+        </div>
+        <div class="fact">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <div><b>كفر قورص، مركز أشمون</b><br><span>محافظة المنوفية</span></div>
+        </div>
+        <div class="fact">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          <div><b>الكشف 200 جنيه</b><br><span>والمتابعة مجانًا</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="services-title">خدمات العيادة</h2>
+        <p>رعاية طفلك من أول أسبوع في حياته، ومتابعة مستمرة بعد كده.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg></div>
+          <h3>كشف الأطفال وحديثي الولادة</h3>
+          <p>كشف كامل للطفل، ومتابعة الحالة خطوة بخطوة.</p>
+        </article>
+        <article class="card">
+          <div class="ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-6.5-3.9-6.5-8.6A4.1 4.1 0 0 1 12 8.6a4.1 4.1 0 0 1 6.5 2.8C18.5 16.1 12 20 12 20z"/></svg></div>
+          <h3>متابعة حديثي الولادة</h3>
+          <p>متابعة المولود الجديد والاطمئنان على وزنه ورضاعته.</p>
+        </article>
+        <article class="card">
+          <div class="ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 3.5l6 6-3 3-6-6z"/><path d="M11.5 6.5l-7 7a2 2 0 0 0-.6 1.4V18h3.1c.5 0 1-.2 1.4-.6l7-7"/><path d="M6 18l-1.5 1.5"/></svg></div>
+          <h3>تطعيمات الأطفال</h3>
+          <p>تطعيمات الطفل في مواعيدها حسب جدول التطعيمات.</p>
+        </article>
+        <article class="card">
+          <div class="ico-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 2.5 4-5"/></svg></div>
+          <h3>متابعة النمو</h3>
+          <p>قياس ومتابعة النمو والوزن والطول مع كل زيارة.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS + PRICE -->
+  <section class="hours" aria-labelledby="hours-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="hours-title">المواعيد وسعر الكشف</h2>
+        <p>العيادة مفتوحة كل يوم، والحجز أونلاين متاح على مدار اليوم.</p>
+      </div>
+      <div class="hours-grid">
+        <div class="hours-card">
+          <span class="hours-label">مواعيد العمل</span>
+          <span class="hours-value">4 م – 12 م</span>
+          <span class="hours-note">يوميًا، طول أيام الأسبوع</span>
+          <span class="free-badge" id="status-badge">مفتوح كل يوم من 4 م</span>
+        </div>
+        <div class="hours-card price-card">
+          <span class="hours-label">سعر الكشف</span>
+          <div class="price-row"><span class="price-num">200</span><span class="price-cur">جنيه</span></div>
+          <span class="free-badge">المتابعة مجانًا</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING BAND -->
+  <section class="book-band" aria-labelledby="book-title">
+    <div class="wrap">
+      <h2 id="book-title">احجز ميعادك أونلاين</h2>
+      <p>اختار الميعاد المناسب من صفحة الحجز، أو كلّمنا على واتساب العيادة.</p>
+      <div class="band-actions">
+        <a class="btn btn-ghost" href="https://tabeeb-hub.com/c/drmohamed-nour">صفحة الحجز</a>
+        <a class="btn btn-wa" href="https://wa.me/201122255229">واتساب العيادة</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section aria-labelledby="location-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="location-title">العنوان والتواصل</h2>
+        <p>العيادة في كفر قورص، مركز أشمون، محافظة المنوفية.</p>
+      </div>
+      <div class="map-grid">
+        <div class="map-frame">
+          <iframe
+            title="موقع العيادة على خرائط جوجل"
+            src="https://www.google.com/maps?q=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%86%D9%88%D8%B1&amp;ll=30.2718318,31.0521943&amp;z=15&amp;hl=ar&amp;output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <div>
+          <div class="addr">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <div>
+              <b>كفر قورص، مركز أشمون</b>
+              <span>محافظة المنوفية، مصر</span>
+            </div>
+          </div>
+          <div class="contact-list">
+            <a class="contact-item" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%AF%D9%83%D8%AA%D9%88%D8%B1+%D9%85%D8%AD%D9%85%D8%AF+%D9%86%D9%88%D8%B1&amp;query_place_id=ChIJsz7rW8ZlWBQRGPSCLL8umAU">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-7-7 18-2.5-7.5z"/></svg>
+              <span>الاتجاهات على خرائط جوجل</span>
+            </a>
+            <a class="contact-item" href="tel:+20483402409">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+              <span>تليفون العيادة<small dir="ltr">048 3402409</small></span>
+            </a>
+            <a class="contact-item" href="https://wa.me/201122255229">
+              <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.33c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.07 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+              <span>واتساب العيادة<small dir="ltr">0112 225 5229</small></span>
+            </a>
+            <a class="contact-item" href="https://www.facebook.com/DrMohamedNourBabyclinic/">
+              <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.3-.04-1.3-.13-2.45-.13-2.42 0-4.05 1.47-4.05 4.18v2.25H7.4V13h2.8v8h3.3z"/></svg>
+              <span>صفحة العيادة على فيسبوك</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <span class="foot-name">عيادة د. محمد نور</span>
+      <nav class="foot-links" aria-label="روابط">
+        <a href="https://tabeeb-hub.com/c/drmohamed-nour">الحجز</a>
+        <a href="https://wa.me/201122255229">واتساب</a>
+        <a href="https://www.facebook.com/DrMohamedNourBabyclinic/">فيسبوك</a>
+        <a href="tel:+20483402409"><span dir="ltr">048 3402409</span></a>
+      </nav>
+    </div>
+    <p class="foot-note">كفر قورص، مركز أشمون، محافظة المنوفية. المواعيد يوميًا من 4 م إلى 12 م.</p>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="تواصل سريع">
+  <a href="tel:+20483402409">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg>
+    اتصال
+  </a>
+  <a href="https://wa.me/201122255229">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.33c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.07 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+    واتساب
+  </a>
+  <a class="primary" href="https://tabeeb-hub.com/c/drmohamed-nour">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M8 3v3M16 3v3M3 10h18"/><path d="M9 15l2 2 4-4"/></svg>
+    احجز ميعاد
+  </a>
+</nav>
+
+<script>
+  // حالة العيادة الآن بتوقيت القاهرة: من 4 م إلى 12 م
+  (function(){
+    var badge = document.getElementById('status-badge');
+    if(!badge) return;
+    try{
+      var parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+      var h = 0, m = 0;
+      parts.forEach(function(p){ if(p.type==='hour') h = parseInt(p.value,10); if(p.type==='minute') m = parseInt(p.value,10); });
+      var minutes = h*60 + m;
+      if(minutes >= 16*60){
+        badge.textContent = 'مفتوح الآن حتى 12 م';
+      }else{
+        badge.textContent = 'يفتح الساعة 4 م';
+      }
+    }catch(e){}
+  })();
+</script>
+</body>
+</html>
