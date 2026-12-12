@@ -229,6 +229,16 @@
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important;scroll-behavior:auto !important}
   }
+
+  /* ---------- vaccines table ---------- */
+  .vax-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+  .vax-table{width:100%;min-width:640px;border-collapse:collapse;background:var(--white);font-size:15.5px}
+  .vax-table th{background:var(--teal);color:#fff;font-weight:800;text-align:right;padding:12px 14px;white-space:nowrap}
+  .vax-table td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+  .vax-table tbody tr:nth-child(even){background:var(--mint-2)}
+  .vax-name{font-weight:800}
+  .vax-brand{display:block;font-weight:600;color:var(--muted);font-size:14px}
+  .vax-price{font-weight:800;color:var(--teal-dark);white-space:nowrap}
 </style>
 </head>
 <body id="top">
@@ -328,6 +338,81 @@
           <h3>أمراض الصدر والحساسية للأطفال</h3>
           <p>كشف ومتابعة حالات الصدر والحساسية عند الأطفال.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- VACCINES -->
+  <section aria-labelledby="vaccines-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="vaccines-title">التطعيمات الإضافية</h2>
+        <p>تطعيمات إضافية متاحة في العيادة، بمواعيدها وأسعار الجرعة.</p>
+      </div>
+      <div class="vax-scroll">
+        <table class="vax-table">
+          <thead>
+            <tr><th>التطعيم</th><th>بيعمل إيه</th><th>المعاد</th><th>سعر الجرعة</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="vax-name">تطعيم الروتا<span class="vax-brand">Rotarix (الأشهر)</span></td>
+              <td rowspan="2">الحماية من النزلات المعوية بسبب فيروس الروتا</td>
+              <td>جرعتين: عند شهرين و٤ شهور</td>
+              <td class="vax-price">646 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم الروتا<span class="vax-brand">Rotateq</span></td>
+              <td>٣ جرعات: عند ٢ و٤ و٦ شهور</td>
+              <td class="vax-price">631 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم المكورات الرئوية<span class="vax-brand">Prevenar 13</span></td>
+              <td rowspan="2">الحماية من الالتهابات الرئوية والتهابات المخ والأذن الوسطى</td>
+              <td rowspan="2">٣ جرعات عند ٢ و٤ و٦ شهور، وجرعة منشطة من ١٢ إلى ١٨ شهر</td>
+              <td class="vax-price">1125 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم المكورات الرئوية<span class="vax-brand">Synflorix</span></td>
+              <td class="vax-price">692 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم الجديري المائي<span class="vax-brand">Varivax / Varilrix</span></td>
+              <td>الوقاية من عدوى فيروس الجديري المائي</td>
+              <td>جرعتين: الأولى من ١٢ إلى ١٨ شهر، والثانية من ٤ إلى ٦ سنوات</td>
+              <td class="vax-price">1340 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم الالتهاب الكبدي الفيروسي أ<span class="vax-brand">Havrix 720 I.U</span></td>
+              <td>الوقاية من الالتهاب الكبدي الذي يسببه فيروس أ</td>
+              <td>جرعتين بعد عمر سنة، بين الجرعتين من ٦ شهور إلى ٥ سنوات</td>
+              <td class="vax-price">578 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم الالتهاب السحائي<span class="vax-brand">Nimenrix</span></td>
+              <td>الوقاية من الحمى الشوكية والتهابات المخ والحبل الشوكي</td>
+              <td>من ٦ أسابيع إلى ٦ شهور: جرعتين بينهم شهرين، وجرعة إضافية عند سنة<br>من ٦ شهور لسنة: جرعة واحدة وجرعة إضافية عند سنة<br>فوق السنة: جرعة واحدة ولا تكرر</td>
+              <td class="vax-price">1275 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم الأنفلونزا الموسمية<span class="vax-brand">Vaxigrip tetra</span></td>
+              <td rowspan="2">الوقاية من الأنفلونزا الموسمية</td>
+              <td rowspan="2">من عمر ٦ شهور — أول مرة: جرعتين بينهم شهر، وبعد كده جرعة واحدة سنويًا</td>
+              <td class="vax-price">370 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم الأنفلونزا الموسمية<span class="vax-brand">Influvac tetra</span></td>
+              <td class="vax-price">350 جنيه</td>
+            </tr>
+            <tr>
+              <td class="vax-name">تطعيم فيروس الورم الحليمي البشري<span class="vax-brand">Cervarix</span></td>
+              <td>الوقاية من الفيروس المسبب لأكثر من ٧٠٪ من سرطان عنق الرحم عند البنات</td>
+              <td>من عمر ٨ إلى ٢٥ سنة: ٣ جرعات، بين كل جرعة والثانية شهرين</td>
+              <td class="vax-price">600 جنيه</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
