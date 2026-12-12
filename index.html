@@ -10,6 +10,16 @@
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="عيادة د. محمد نور | طب الأطفال وحديثي الولادة">
 <meta property="og:description" content="كفر قورص – مركز أشمون – المنوفية، بجوار صيدلية د. عبير إبراهيم يونس. يوميًا من 4 م حتى 12 بالليل. المتابعة مجانًا.">
+<meta property="og:url" content="https://dr-mohamednour.github.io/">
+<meta property="og:image" content="https://dr-mohamednour.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="عيادة د. محمد نور – طب الأطفال وحديثي الولادة، كفر قورص، أشمون">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="عيادة د. محمد نور | طب الأطفال وحديثي الولادة">
+<meta name="twitter:description" content="كفر قورص – مركز أشمون – المنوفية، بجوار صيدلية د. عبير إبراهيم يونس. يوميًا من 4 م حتى 12 بالليل.">
+<meta name="twitter:image" content="https://dr-mohamednour.github.io/assets/og-image.jpg">
+<link rel="canonical" href="https://dr-mohamednour.github.io/">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -234,6 +244,7 @@
   /* ---------- vaccines table ---------- */
   .vax-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
   .vax-table{width:100%;min-width:640px;border-collapse:collapse;background:var(--white);font-size:15.5px}
+  .vax-table.fit{min-width:0}
   .vax-table th{background:var(--teal);color:#fff;font-weight:800;text-align:right;padding:12px 14px;white-space:nowrap}
   .vax-table td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
   .vax-table tbody tr:nth-child(even){background:var(--mint-2)}
@@ -276,7 +287,41 @@
   .clinic-video{max-width:360px;margin:0 auto}
   .clinic-video video{width:100%;display:block;border-radius:var(--radius);box-shadow:var(--shadow);background:#000}
   .clinic-video figcaption{margin-top:12px;text-align:center;color:var(--muted)}
+  .emergency{display:flex;gap:8px;align-items:flex-start;margin-top:18px;padding:12px 14px;border-radius:14px;background:#fff6f5;border:1px solid #f2cfc9;color:#7a2f27;font-size:14.5px;line-height:1.65}
+  .emergency b{color:#8f2a1f;white-space:nowrap}
+  .emergency a{color:#8f2a1f;font-weight:800;text-decoration:underline}
+  .updated{display:inline-block;margin-top:8px;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--muted);font-size:12.5px;font-weight:600}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "عيادة د. محمد نور",
+  "description": "عيادة طب الأطفال وحديثي الولادة في كفر قورص، مركز أشمون، محافظة المنوفية.",
+  "url": "https://dr-mohamednour.github.io/",
+  "image": "https://dr-mohamednour.github.io/assets/og-image.jpg",
+  "logo": "https://dr-mohamednour.github.io/assets/logo.png",
+  "telephone": "+20483402409",
+  "medicalSpecialty": "Pediatric",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "طريق مستشفى العربي، أمام المسجد البحري، بجوار صيدلية د. عبير إبراهيم يونس",
+    "addressLocality": "كفر قورص، مركز أشمون",
+    "addressRegion": "المنوفية",
+    "postalCode": "6030225",
+    "addressCountry": "EG"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": 30.2718318, "longitude": 31.0521943},
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "16:00",
+    "closes": "23:59"
+  }],
+  "sameAs": ["https://www.facebook.com/DrMohamedNourBabyclinic/"],
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=عيادة+دكتور+محمد+نور&query_place_id=ChIJsz7rW8ZlWBQRGPSCLL8umAU"
+}
+</script>
 </head>
 <body id="top">
 
@@ -289,7 +334,7 @@
         <span class="brand-sub">طب الأطفال وحديثي الولادة</span>
       </span>
     </a>
-    <a class="btn btn-primary btn-sm" href="https://tabeeb-hub.com/c/drmohamed-nour">احجز ميعاد</a>
+    <a class="btn btn-primary btn-sm" href="https://tabeeb-hub.com/ar/c/drmohamed-nour/book">احجز ميعاد</a>
   </div>
 </header>
 
@@ -307,9 +352,9 @@
             <p class="lead">طب الأطفال وحديثي الولادة</p>
           </div>
         </div>
-        <p class="intro">كشف الأطفال وحديثي الولادة، متابعة المولود الجديد، التطعيمات، ومتابعة النمو. الحجز متاح أونلاين في أي وقت.</p>
+        <p class="intro">كشف الأطفال وحديثي الولادة، متابعة المولود الجديد، التطعيمات، ومتابعة النمو. الحجز أونلاين في أي وقت، والعيادة بترد عليك لتأكيد الميعاد.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://tabeeb-hub.com/c/drmohamed-nour">
+          <a class="btn btn-primary" href="https://tabeeb-hub.com/ar/c/drmohamed-nour/book">
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M8 3v3M16 3v3M3 10h18"/><path d="M9 15l2 2 4-4"/></svg>
             احجز ميعاد
           </a>
@@ -317,6 +362,10 @@
             <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.33c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.07 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
             واتساب العيادة
           </a>
+        </div>
+        <div class="emergency" role="note">
+          <b>طوارئ:</b>
+          <span>لو الطفل عنده صعوبة في التنفس أو زُرقة في الشفايف أو تشنج أو فقدان وعي، اتصل بالإسعاف فورًا على <a href="tel:123">123</a>، أو ودّيه أقرب مستشفى. الحالات دي مش بتستنى ميعاد.</span>
         </div>
       </div>
 
@@ -399,7 +448,7 @@
         <h2 id="video-title">تعرف على العيادة</h2>
       </div>
       <figure class="clinic-video">
-        <video controls playsinline preload="metadata" poster="assets/image.jpeg" src="assets/clinic-video.mp4"></video>
+        <video controls playsinline preload="none" poster="assets/image.jpeg" width="720" height="1280" src="assets/clinic-video.mp4"></video>
         <figcaption>جولة سريعة: خدمات العيادة ومواعيدها وطريقة الحجز</figcaption>
       </figure>
     </div>
@@ -409,7 +458,7 @@
   <section aria-labelledby="vaccines-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="vaccines-title">التطعيمات الإضافية</h2>
+        <h2 id="vaccines-title">التطعيمات الإضافية</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>تطعيمات إضافية متاحة في العيادة، بمواعيدها وأسعار الجرعة.</p>
       </div>
       <div class="vax-scroll">
@@ -476,6 +525,7 @@
           </tbody>
         </table>
       </div>
+      <p class="advice-note">الأسعار قابلة للتغيير، وبتختلف حسب توفر التطعيم في السوق. اسأل العيادة عن سعر الجرعة قبل ما تيجي.</p>
     </div>
   </section>
 
@@ -484,7 +534,7 @@
   <section aria-labelledby="advice-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="advice-title">نصائح للأهل</h2>
+        <h2 id="advice-title">نصائح للأهل</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>ست مواضيع عملية تساعدك تتعامل مع طفلك في البيت باطمئنان، وتعرف إمتى لازم ترجع للعيادة فورا. دوس على أي موضوع عشان يفتح.</p>
       </div>
       <div class="advice-list">
@@ -572,7 +622,7 @@
   <section aria-labelledby="meals-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="meals-title">أكل الطفل من ٤ شهور</h2>
+        <h2 id="meals-title">أكل الطفل من ٤ شهور</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>وجبات مقترحة متقسمة بالعمر، من أول التذوق لحد أكل العيلة. دوس على أي مرحلة عشان تفتح.</p>
       </div>
       <p style="margin-bottom:16px"><b>قبل ما نبدأ — علامات الاستعداد:</b> الطفل بيقعد مسنود وراسه ثابتة، بيفتح بقه لما الأكل يقرب، ولسانه ما بيدفعش الأكل لبره. لو العلامات دي مش موجودة، استنى شوية. والرضاعة بتكمل زي ما هي، الأكل في الأول مجرد تذوق وتدريب.</p>
@@ -642,11 +692,11 @@
   <section aria-labelledby="epi-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="epi-title">جدول التطعيمات الإجبارية</h2>
+        <h2 id="epi-title">جدول التطعيمات الإجبارية</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>تطعيمات وزارة الصحة الإجبارية من الولادة لحد سنة ونص، ومواعيد كل جرعة.</p>
       </div>
       <div class="vax-scroll">
-        <table class="vax-table">
+        <table class="vax-table fit">
           <thead><tr><th>العمر</th><th>التطعيمات</th></tr></thead>
           <tbody>
             <tr><td class="vax-name">عند الولادة</td><td>الدرن (BCG) + الالتهاب الكبدي ب (خلال أول ٢٤ ساعة) + الجرعة الصفرية من شلل الأطفال بالفم</td></tr><tr><td class="vax-name">شهرين</td><td>الخماسي (الدفتيريا والسعال الديكي والتيتانوس والالتهاب الكبدي ب والمستدمية النزلية) + شلل الأطفال بالفم + شلل الأطفال بالحقن (سولك)</td></tr><tr><td class="vax-name">٤ شهور</td><td>الخماسي (الجرعة التانية) + شلل الأطفال بالفم + شلل الأطفال بالحقن (سولك)</td></tr><tr><td class="vax-name">٦ شهور</td><td>الخماسي (الجرعة التالتة) + شلل الأطفال بالفم + شلل الأطفال بالحقن (سولك)</td></tr><tr><td class="vax-name">٩ شهور</td><td>شلل الأطفال بالفم + كبسولة فيتامين أ</td></tr><tr><td class="vax-name">سنة</td><td>الثلاثي الفيروسي MMR (الحصبة والنكاف والحصبة الألمانية) + شلل الأطفال بالفم</td></tr><tr><td class="vax-name">سنة ونص</td><td>الجرعة المنشطة من الثلاثي البكتيري + الجرعة التانية من الثلاثي الفيروسي MMR + جرعة منشطة من شلل الأطفال بالفم + كبسولة فيتامين أ</td></tr>
@@ -661,22 +711,57 @@
   <section aria-labelledby="vitamind-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="vitamind-title">فيتامين د</h2>
-        <p>ليه مهم، والجرعة الوقائية حسب العمر، وأنواع النقط المتوفرة وجرعة كل نوع.</p>
+        <h2 id="vitamind-title">فيتامين د</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
+        <p>ليه مهم، والجرعة الوقائية حسب العمر، وأنواع النقط المتوفرة وتركيز كل نوع.</p>
       </div>
       <p style="margin-bottom:12px">فيتامين د مهم لنمو العظام والأسنان ولمناعة الطفل، ونقصه ممكن يعمل لين عظام وتأخر في التسنين والمشي. الشمس والأكل لوحدهم غالبًا مش كفاية للرضع، عشان كده الجرعة الوقائية اليومية هي <b>٤٠٠ وحدة دولية تحت سنة</b> و<b>٦٠٠ وحدة فوق سنة</b>.</p>
       <div class="advice-body" style="padding:0">
-<ul><li>كل نوع تركيزه مختلف، والنقطة مش زي النقطة: ما تبدلش نوع بنوع بنفس عدد النقط من نفسك.</li><li>نوع واحد بس في المرة، وما تجمعش مصدرين مع بعض (نقط فيتامين د + فيتامينات متعددة فيها فيتامين د).</li><li>راجع العلبة والنشرة قبل أول استخدام، واسأل الصيدلي عن التركيز قبل ما تبدل نوع بآخر.</li><li>الجرعات اللي في الجدول وقائية للطفل السليم، مش علاج لنقص مشخص؛ لو فيه نقص أو أعراض، الجرعة العلاجية يحددها الطبيب بعد الكشف والتحليل.</li></ul>
+<ul><li>كل نوع تركيزه مختلف، والنقطة مش زي النقطة: ما تبدلش نوع بنوع بنفس عدد النقط من نفسك.</li><li>نوع واحد بس في المرة، وما تجمعش مصدرين مع بعض (نقط فيتامين د + فيتامينات متعددة فيها فيتامين د).</li><li>راجع العلبة والنشرة قبل أول استخدام، واسأل الصيدلي عن التركيز قبل ما تبدل نوع بآخر.</li><li>الجرعة الوقائية اللي فوق للطفل السليم، مش علاج لنقص مشخص؛ لو فيه نقص أو أعراض، الجرعة العلاجية يحددها الطبيب بعد الكشف والتحليل.</li></ul>
       </div>
       <div class="vax-scroll">
-        <table class="vax-table">
-          <thead><tr><th>الاسم</th><th>التركيز</th><th>الجرعة اليومية الوقائية</th></tr></thead>
+        <table class="vax-table fit">
+          <thead><tr><th>الاسم</th><th>التركيز</th></tr></thead>
           <tbody>
-            <tr class="group-row"><td colspan="3">نقطة واحدة يومياً</td></tr><tr><td class="vax-name">كوليتريكس د3 400</td><td>400 وحدة/نقطة</td><td>نقطة/يوم = 400 وحدة</td></tr><tr><td class="vax-name">لايف د3 (Protem)</td><td>400 وحدة</td><td>نقطة/يوم = 400 وحدة</td></tr><tr><td class="vax-name">فور كيدز د3 (Orchidia)</td><td>400 وحدة/نقطة</td><td>نقطة/يوم = 400 وحدة</td></tr><tr><td class="vax-name">تولانجو دروب (Tulangodrop)</td><td>400 وحدة/نقطة</td><td>نقطة/يوم = 400 وحدة</td></tr><tr><td class="vax-name">جينيبيبي دي (Genebaby D)</td><td>400 وحدة/نقطة</td><td>نقطة/يوم = 400 وحدة</td></tr><tr><td class="vax-name">إيمونو ماش د (Immuno-Mash D)</td><td>400 وحدة/نقطة</td><td>نقطة/يوم = 400 وحدة</td></tr><tr class="group-row"><td colspan="3">نقطتان يومياً</td></tr><tr><td class="vax-name">ديفيتون دي</td><td>200 وحدة/نقطة</td><td>نقطتان/يوم = 400 وحدة</td></tr><tr><td class="vax-name">أوكتا د3</td><td>200 وحدة/نقطة</td><td>نقطتان = 400 وحدة، 3 نقط فوق سنة = 600 وحدة</td></tr><tr><td class="vax-name">دالدروب (Daldrop)</td><td>200 وحدة/نقطة</td><td>نقطتان/يوم = 400 وحدة</td></tr><tr><td class="vax-name">ديفارول إس (Devarol-S)</td><td>4500 وحدة/مل</td><td>نقطتان/يوم = 400 وحدة</td></tr><tr><td class="vax-name">دي 3 كيدز دروب (D3 Kids Drops)</td><td>200 وحدة/نقطة</td><td>نقطتان/يوم = 400 وحدة</td></tr><tr class="group-row"><td colspan="3">٤ نقط يومياً</td></tr><tr><td class="vax-name">فيدروب</td><td>100 وحدة/نقطة</td><td>4 نقط = 400 وحدة، 6 نقط فوق سنة = 600 وحدة</td></tr><tr><td class="vax-name">هيرو د3</td><td>100 وحدة/نقطة</td><td>4 نقط = 400 وحدة، 6 نقط فوق سنة = 600 وحدة</td></tr><tr><td class="vax-name">سوبر كيدز د3</td><td>100 وحدة/نقطة</td><td>4 نقط/يوم = 400 وحدة</td></tr><tr><td class="vax-name">هيرو د3 ك2</td><td>D3 1000 وحدة/مل + K2</td><td>من 7 شهور: 4 نقط = 400 وحدة، فوق سنة 0.25 مل</td></tr><tr><td class="vax-name">ديفونتا (Defonta)</td><td>100 وحدة/نقطة</td><td>الجرعة يحددها الطبيب</td></tr><tr><td class="vax-name">ونفيرول بون (Oneferol Bone)</td><td>100 وحدة/نقطة (2800 وحدة/مل)</td><td>4 نقط/يوم = 400 وحدة</td></tr><tr class="group-row"><td colspan="3">٥ نقط يومياً</td></tr><tr><td class="vax-name">جانبرو</td><td>—</td><td>5 نقط يومياً</td></tr><tr><td class="vax-name">ليمتلس بيبي دي</td><td>80 وحدة/نقطة</td><td>5 نقط = 400 وحدة، أو ربع قطارة = 400 وحدة</td></tr><tr class="group-row"><td colspan="3">بالمللي / القطارة (مش بالنقط)</td></tr><tr><td class="vax-name">ثري 400</td><td>400 وحدة/0.5 مل</td><td>0.5 مل/يوم = 400 وحدة</td></tr><tr><td class="vax-name">ثري 600</td><td>600 وحدة/0.5 مل</td><td>0.5 مل/يوم — فوق السنة فقط</td></tr><tr><td class="vax-name">سانسو د3</td><td>800 وحدة/مل</td><td>0.5 مل/يوم = 400 وحدة</td></tr><tr><td class="vax-name">أوسيلور د (Ossilor-D)</td><td>400 وحدة/0.5 مل (800 وحدة/مل)</td><td>0.5 مل/يوم = 400 وحدة</td></tr><tr><td class="vax-name">مادوفيت د3 (Maddovit D3)</td><td>400 وحدة/مل</td><td>1 مل/يوم = 400 وحدة</td></tr><tr><td class="vax-name">يو آر دي (UR-D)</td><td>200 وحدة/مل</td><td>2 مل/يوم = 400 وحدة</td></tr><tr><td class="vax-name">بيبي فيت</td><td>D3 400 وحدة/مل + فيتامينات</td><td>قطارة (1 مل)/يوم</td></tr><tr><td class="vax-name">دي ديب</td><td>—</td><td>نصف قطارة تحت سنة / قطارة فوق سنة</td></tr><tr><td class="vax-name">دي 3 تاج (D3-Tag)</td><td>1000 وحدة/مل</td><td>0.4 مل/يوم = 400 وحدة</td></tr><tr><td class="vax-name">كاديبرو د3</td><td>400 وحدة/مل</td><td>1 مل/يوم = 400 وحدة</td></tr><tr><td class="vax-name">دال بورت (Dal-Port)</td><td>400 وحدة/مل</td><td>1 مل/يوم = 400 وحدة</td></tr><tr class="group-row"><td colspan="3">الجرعة يحددها الطبيب</td></tr><tr><td class="vax-name">ديفيتون دي فورت</td><td>10000 وحدة/مل</td><td>الجرعة يحددها الطبيب</td></tr><tr><td class="vax-name">كوليتريكس د3 1000</td><td>1000 وحدة/نقطة</td><td>الجرعة يحددها الطبيب</td></tr><tr><td class="vax-name">وان ألفا</td><td>ألفاكالسيدول 2 ميكروجرام/مل</td><td>بوصفة طبية فقط</td></tr><tr><td class="vax-name">كيدو 3</td><td>400 وحدة/نقطة</td><td>الجرعة يحددها الطبيب</td></tr><tr><td class="vax-name">د3 نابكو (D3 Nabco)</td><td>2400 وحدة/مل</td><td>الجرعة يحددها الطبيب</td></tr><tr><td class="vax-name">أوريدال (Oridal)</td><td>التركيز غير مذكور</td><td>الجرعة يحددها الطبيب</td></tr>
+            <tr><td class="vax-name">كوليتريكس د3 400</td><td>400 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">لايف د3 (Protem)</td><td>400 وحدة</td></tr>
+            <tr><td class="vax-name">فور كيدز د3 (Orchidia)</td><td>400 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">تولانجو دروب (Tulangodrop)</td><td>400 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">جينيبيبي دي (Genebaby D)</td><td>400 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">إيمونو ماش د (Immuno-Mash D)</td><td>400 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">ديفيتون دي</td><td>200 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">أوكتا د3</td><td>200 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">دالدروب (Daldrop)</td><td>200 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">ديفارول إس (Devarol-S)</td><td>4500 وحدة/مل</td></tr>
+            <tr><td class="vax-name">دي 3 كيدز دروب (D3 Kids Drops)</td><td>200 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">فيدروب</td><td>100 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">هيرو د3</td><td>100 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">سوبر كيدز د3</td><td>100 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">هيرو د3 ك2</td><td>D3 1000 وحدة/مل + K2</td></tr>
+            <tr><td class="vax-name">ديفونتا (Defonta)</td><td>100 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">ونفيرول بون (Oneferol Bone)</td><td>100 وحدة/نقطة (2800 وحدة/مل)</td></tr>
+            <tr><td class="vax-name">جانبرو</td><td>—</td></tr>
+            <tr><td class="vax-name">ليمتلس بيبي دي</td><td>80 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">ثري 400</td><td>400 وحدة/0.5 مل</td></tr>
+            <tr><td class="vax-name">ثري 600</td><td>600 وحدة/0.5 مل</td></tr>
+            <tr><td class="vax-name">سانسو د3</td><td>800 وحدة/مل</td></tr>
+            <tr><td class="vax-name">أوسيلور د (Ossilor-D)</td><td>400 وحدة/0.5 مل (800 وحدة/مل)</td></tr>
+            <tr><td class="vax-name">مادوفيت د3 (Maddovit D3)</td><td>400 وحدة/مل</td></tr>
+            <tr><td class="vax-name">يو آر دي (UR-D)</td><td>200 وحدة/مل</td></tr>
+            <tr><td class="vax-name">بيبي فيت</td><td>D3 400 وحدة/مل + فيتامينات</td></tr>
+            <tr><td class="vax-name">دي ديب</td><td>—</td></tr>
+            <tr><td class="vax-name">دي 3 تاج (D3-Tag)</td><td>1000 وحدة/مل</td></tr>
+            <tr><td class="vax-name">كاديبرو د3</td><td>400 وحدة/مل</td></tr>
+            <tr><td class="vax-name">دال بورت (Dal-Port)</td><td>400 وحدة/مل</td></tr>
+            <tr><td class="vax-name">ديفيتون دي فورت</td><td>10000 وحدة/مل</td></tr>
+            <tr><td class="vax-name">كوليتريكس د3 1000</td><td>1000 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">وان ألفا</td><td>ألفاكالسيدول 2 ميكروجرام/مل</td></tr>
+            <tr><td class="vax-name">كيدو 3</td><td>400 وحدة/نقطة</td></tr>
+            <tr><td class="vax-name">د3 نابكو (D3 Nabco)</td><td>2400 وحدة/مل</td></tr>
+            <tr><td class="vax-name">أوريدال (Oridal)</td><td>التركيز غير مذكور</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="advice-note">الأنواع مرتبة حسب عدد النقط في الجرعة. لو النوع اللي عندك مش في الجدول، أو مش متأكد من جرعته، اسأل الطبيب قبل ما تبدأ أو تبدّل.</p>
+      <p class="advice-note">الأنواع مرتبة حسب تركيز النقطة. الجرعة اليومية = ٤٠٠ وحدة تحت سنة أو ٦٠٠ وحدة فوق سنة، مقسومة على تركيز النقطة اللي عندك. لو النوع اللي عندك مش في الجدول أو مش متأكد من تركيزه، اسأل الطبيب أو الصيدلي قبل ما تبدأ أو تبدّل.</p>
     </div>
   </section>
 
@@ -684,7 +769,7 @@
   <section aria-labelledby="chest-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="chest-title">حساسية الصدر عند الأطفال</h2>
+        <h2 id="chest-title">حساسية الصدر عند الأطفال</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>علاماتها ومهيجاتها وطريقة البخاخة الصح، وإمتى تبقى الحالة طارئة. دوس على أي موضوع عشان يفتح.</p>
       </div>
       <div class="advice-list">
@@ -734,7 +819,7 @@
   <section aria-labelledby="nebulizer-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="nebulizer-title">جلسات النيبولايزر في البيت</h2>
+        <h2 id="nebulizer-title">جلسات النيبولايزر في البيت</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>أخطاء شائعة في جلسات البخار، كل خطأ بيعمل إيه والصح إيه. دوس على أي خطأ عشان يفتح.</p>
       </div>
       <div class="advice-list">
@@ -791,14 +876,14 @@
         <details class="advice">
           <summary><span>تكرار الفنتولين كل ساعة في البيت</span></summary>
           <div class="advice-body">
-<p><b>بيعمل إيه:</b> ضربات قلب سريعة ورعشة، وبيخفي إن الحالة بتسوء.</p><p style="margin-top:6px"><b>الصح:</b> كل 4-6 ساعات، ولو محتاجه أقل من كده يبقى دكتور فوراً.</p>
+<p><b>بيعمل إيه:</b> ضربات قلب سريعة ورعشة، وبيخفي إن الحالة بتسوء.</p><p style="margin-top:6px"><b>الصح:</b> الجلسات بمواعيد وعدد البخات اللي الطبيب حددها، ولو الطفل محتاج جلسات أقرب من كده يبقى دكتور فوراً.</p>
           </div>
         </details>
 
         <details class="advice">
           <summary><span>أسئلة بتتكرر عن الجلسات</span></summary>
           <div class="advice-body">
-<ul><li>مدة الجلسة: من 5 لـ 15 دقيقة، لحد ما البخار يخلص والكوب يفضى.</li><li>الوقت بين الجلسة والتانية: الفنتولين كل 4-6 ساعات عند الحاجة، ولو الطفل محتاجه كل أقل من 4 ساعات يبقى لازم دكتور فوراً.</li><li>خلط أكتر من مادة: فنتولين + أتروفنت أشهر خلطة، وفنتولين + بولميكورت ينفع، بس الخلط بس اللي الدكتور قاله، وممنوع الزيوت والأعشاب وأي حاجة مش موصوفة.</li><li>لو الطفل سخن: ينفع نعمل الجلسة، السخونية مش مانع، بس لو عالية مع نهجان يبقى لازم دكتور فوراً.</li><li>لو عنده عيب خلقي بسيط في القلب: معظم الجلسات آمنة، بس لازم الدكتور يعرف بالعيب، ونحذر من تكرار الفنتولين كتير لأنه بيزود ضربات القلب.</li></ul>            <div class="danger-box">
+<ul><li>مدة الجلسة: من 5 لـ 15 دقيقة، لحد ما البخار يخلص والكوب يفضى.</li><li>الوقت بين الجلسة والتانية: حسب اللي الطبيب حدده، ولو الطفل محتاج جلسات أقرب من كده يبقى لازم دكتور فوراً.</li><li>خلط أكتر من مادة: فنتولين + أتروفنت أشهر خلطة، وفنتولين + بولميكورت ينفع، بس الخلط بس اللي الدكتور قاله، وممنوع الزيوت والأعشاب وأي حاجة مش موصوفة.</li><li>لو الطفل سخن: ينفع نعمل الجلسة، السخونية مش مانع، بس لو عالية مع نهجان يبقى لازم دكتور فوراً.</li><li>لو عنده عيب خلقي بسيط في القلب: معظم الجلسات آمنة، بس لازم الدكتور يعرف بالعيب، ونحذر من تكرار الفنتولين كتير لأنه بيزود ضربات القلب.</li></ul>            <div class="danger-box">
               <h4>إمتى يحتاج أكسجين؟</h4>
               <ul><li>نسبة الأكسجين أقل من 92%، أو فيه نهجان وشد في الصدر وزرقة شفايف: دي طوارئ ولازم مستشفى، مش جلسة في البيت.</li></ul>
             </div>
@@ -812,7 +897,7 @@
   <section aria-labelledby="growth-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="growth-title">الوزن والطول الطبيعي حسب العمر</h2>
+        <h2 id="growth-title">الوزن والطول الطبيعي حسب العمر</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>متوسطات تقريبية (حوالي) لوزن وطول الأطفال من الولادة لحد ٥ سنين حسب منظمة الصحة العالمية.</p>
       </div>
       <div class="vax-scroll">
@@ -831,7 +916,7 @@
   <section aria-labelledby="milestones-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="milestones-title">تطور الطفل حسب العمر</h2>
+        <h2 id="milestones-title">تطور الطفل حسب العمر</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>طفلك بيعمل إيه في كل عمر: حركي ولغوي واجتماعي. دوس على أي عمر عشان يفتح.</p>
       </div>
       <div class="advice-list">
@@ -910,7 +995,7 @@
   <section aria-labelledby="fever-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="fever-title">الحرارة عند الأطفال</h2>
+        <h2 id="fever-title">الحرارة عند الأطفال</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>قياس الحرارة الصح، وإمتى نقلق، والتعامل في البيت. دوس على أي موضوع عشان يفتح.</p>
       </div>
       <div class="advice-list">
@@ -946,7 +1031,7 @@
   <section aria-labelledby="teething-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2 id="teething-title">التسنين</h2>
+        <h2 id="teething-title">التسنين</h2><span class="updated">آخر تحديث: ديسمبر 2026</span>
         <p>مواعيد طلوع الأسنان وأعراضها الطبيعية، وإيه اللي مش من التسنين. دوس على أي موضوع عشان يفتح.</p>
       </div>
       <div class="advice-list">
@@ -961,7 +1046,7 @@
         <details class="advice">
           <summary><span>الأعراض الطبيعية</span></summary>
           <div class="advice-body">
-<ul><li>لعاب زيادة عن المعتاد.</li><li>عضّ في كل حاجة يقدر يوصلها.</li><li>قلق بسيط ونوم متقطع شوية.</li><li>لثة وارمة وحساسة مكان السنة اللي طالعة.</li><li>حرارة بسيطة جدًا أحيانًا.</li></ul>
+<ul><li>لعاب زيادة عن المعتاد.</li><li>عضّ في كل حاجة يقدر يوصلها.</li><li>قلق بسيط ونوم متقطع شوية.</li><li>لثة وارمة وحساسة مكان السنة اللي طالعة.</li></ul>
           </div>
         </details>
 
@@ -1060,10 +1145,10 @@
   <!-- BOOKING BAND -->
   <section class="book-band" aria-labelledby="book-title">
     <div class="wrap">
-      <h2 id="book-title">احجز ميعادك أونلاين</h2>
-      <p>اختار الميعاد المناسب من صفحة الحجز، أو كلّمنا على واتساب العيادة.</p>
+      <h2 id="book-title">اطلب ميعادك أونلاين</h2>
+      <p>اختار اليوم والوقت اللي يناسبك من صفحة الحجز، والعيادة بترد عليك لتأكيد الميعاد، أو كلّمنا على واتساب العيادة.</p>
       <div class="band-actions">
-        <a class="btn btn-ghost" href="https://tabeeb-hub.com/c/drmohamed-nour">صفحة الحجز</a>
+        <a class="btn btn-ghost" href="https://tabeeb-hub.com/ar/c/drmohamed-nour/book">صفحة الحجز</a>
         <a class="btn btn-wa" href="https://wa.me/201122255229">واتساب العيادة</a>
       </div>
     </div>
@@ -1105,6 +1190,10 @@
               <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.33c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.07 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
               <span>واتساب العيادة<small dir="ltr">0112 225 5229</small></span>
             </a>
+            <a class="contact-item" href="https://search.google.com/local/reviews?placeid=ChIJsz7rW8ZlWBQRGPSCLL8umAU" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>
+              <span>تقييم العيادة على جوجل<small>شوف التقييمات على خرائط جوجل</small></span>
+            </a>
             <a class="contact-item" href="https://www.facebook.com/DrMohamedNourBabyclinic/">
               <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.3-.04-1.3-.13-2.45-.13-2.42 0-4.05 1.47-4.05 4.18v2.25H7.4V13h2.8v8h3.3z"/></svg>
               <span>صفحة العيادة على فيسبوك</span>
@@ -1122,7 +1211,7 @@
     <div class="foot-top">
       <span class="foot-name">عيادة د. محمد نور</span>
       <nav class="foot-links" aria-label="روابط">
-        <a href="https://tabeeb-hub.com/c/drmohamed-nour">الحجز</a>
+        <a href="https://tabeeb-hub.com/ar/c/drmohamed-nour/book">الحجز</a>
         <a href="https://wa.me/201122255229">واتساب</a>
         <a href="https://www.facebook.com/DrMohamedNourBabyclinic/">فيسبوك</a>
         <a href="tel:+20483402409"><span dir="ltr">048 3402409</span></a>
@@ -1141,7 +1230,7 @@
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.33c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.24-8.07 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
     واتساب
   </a>
-  <a class="primary" href="https://tabeeb-hub.com/c/drmohamed-nour">
+  <a class="primary" href="https://tabeeb-hub.com/ar/c/drmohamed-nour/book">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M8 3v3M16 3v3M3 10h18"/><path d="M9 15l2 2 4-4"/></svg>
     احجز ميعاد
   </a>
