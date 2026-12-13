@@ -903,7 +903,16 @@
           <summary>طفلك بيصرخ من المغص… يهدى شوية وبعدين يصرخ تاني؟</summary>
           <div class="advice-body">
             <figure class="clinic-video">
-              <video controls playsinline preload="none" width="720" height="1280" src="assets/intussusception.mp4"></video>
+              <video id="emergency-video" controls playsinline preload="none" width="720" height="1280"></video>
+              <button type="button" class="btn btn-primary btn-block" id="emergency-play" style="margin-top:12px">▶ شغّل الفيديو</button>
+              <script>
+              document.getElementById('emergency-play').addEventListener('click',function(){
+                var btn=this;btn.textContent='جاري التحميل…';btn.disabled=true;
+                var s=document.createElement('script');s.src='assets/intussusception-video.js';
+                s.onload=function(){var v=document.getElementById('emergency-video');v.src=window.INTUSSUSCEPTION_VIDEO;btn.remove();v.play();};
+                document.body.appendChild(s);
+              });
+              </script>
               <figcaption>الانغلاف المعوي في الرضع — علامات ما تستناش</figcaption>
             </figure>
             <p>ماتعتبريهوش مغص عادي، حتى لو بين النوبات رجع هادي وباين كويس. أحد الأسباب اللي لازم نستبعدها هو «الانغلاف المعوي»: يعني جزء من الأمعاء بيدخل جوّه الجزء اللي بعده، وده ممكن يسبب انسداد ويأثر على وصول الدم للأمعاء. وأكتر اللي بيحصل فيه بين ٣ شهور وسنة، والذروة بين ٥ و٩ شهور.</p>
