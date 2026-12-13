@@ -903,13 +903,20 @@
           <summary>طفلك بيصرخ من المغص… يهدى شوية وبعدين يصرخ تاني؟</summary>
           <div class="advice-body">
             <figure class="clinic-video">
-              <video id="emergency-video" controls playsinline preload="none" width="720" height="1280"></video>
-              <button type="button" class="btn btn-primary btn-block" id="emergency-play" style="margin-top:12px">▶ شغّل الفيديو</button>
+              <div id="emergency-video-wrap" style="position:relative;cursor:pointer" role="button" aria-label="شغّل الفيديو">
+                <video id="emergency-video" controls playsinline preload="none" width="720" height="1280" style="pointer-events:none"></video>
+                <div id="emergency-play-icon" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(7,86,77,.35);border-radius:var(--radius)">
+                  <span style="width:84px;height:84px;border-radius:50%;background:#c0392b;color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px">▶</span>
+                </div>
+              </div>
               <script>
-              document.getElementById('emergency-play').addEventListener('click',function(){
-                var btn=this;btn.textContent='جاري التحميل…';btn.disabled=true;
+              document.getElementById('emergency-video-wrap').addEventListener('click',function(){
+                var v=document.getElementById('emergency-video');
+                if(v.src){return;}
+                var icon=document.getElementById('emergency-play-icon');
+                icon.innerHTML='<span style="color:#fff;font-weight:700;font-size:20px">جاري التحميل…</span>';
                 var s=document.createElement('script');s.src='assets/intussusception-video.js';
-                s.onload=function(){var v=document.getElementById('emergency-video');v.src=window.INTUSSUSCEPTION_VIDEO;btn.remove();v.play();};
+                s.onload=function(){v.src=window.INTUSSUSCEPTION_VIDEO;v.style.pointerEvents='auto';icon.remove();v.play();};
                 document.body.appendChild(s);
               });
               </script>
