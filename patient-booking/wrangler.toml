@@ -1,0 +1,20 @@
+name = "patient-booking"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+keep_vars = true
+
+# Existing D1 database already created and bound in the dashboard as DB.
+# database_id must be filled from the dashboard (D1 > patient-booking-db)
+# before the first Workers Builds deploy, otherwise Wrangler may
+# provision a new empty database instead of using the existing one.
+[[d1_databases]]
+binding = "DB"
+database_name = "patient-booking-db"
+database_id = "2e069f91-3faa-49f1-bdf4-22690f00564a"
+
+[vars]
+CLINIC_NAME = "عيادة د. محمد نور لطب الأطفال وحديثي الولادة"
+CLINIC_DETAILS = "كفر قورص، أشمون — يوميًا من 4 العصر لـ 12 بالليل"
+CLINIC_WHATSAPP = "01122255229"
+TIME_ZONE = "Africa/Cairo"
