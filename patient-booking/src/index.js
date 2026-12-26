@@ -387,7 +387,7 @@ function clinicPage(env) {
 <div id="board" style="display:none">
 <div class="card"><div class="row">
 <button id="callNext" style="background:#0b6e63;color:#fff">📣 نداء اللي بعده</button>
-<button id="refresh">تحديث</button><button id="clearToday">مسح دور النهاردة</button></div>
+<button id="refresh">تحديث</button><button id="soundBtn">🔔 فعّل صوت التنبيه</button><button id="clearToday">مسح دور النهاردة</button></div>
 <p class="small" id="summary"></p></div>
 <div id="list"></div>
 <div class="card"><h3 style="margin-top:0">الإعدادات</h3>
@@ -402,12 +402,25 @@ function clinicPage(env) {
 const $=id=>document.getElementById(id);
 const ST={waiting:'في الانتظار',called:'دخل / بيتنادى',done:'تم الكشف',no_show:'لم يحضر',cancelled:'ملغي'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let knownIds=null,audioCtx=null;const baseTitle=document.title;
+function beep(){try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==='suspended')audioCtx.resume();
+ [0,0.35,0.7].forEach(t=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.frequency.value=880;o.connect(g);g.connect(audioCtx.destination);
+  const st=audioCtx.currentTime+t;g.gain.setValueAtTime(0.25,st);
+  g.gain.exponentialRampToValueAtTime(0.001,st+0.3);o.start(st);o.stop(st+0.32);});
+ if(navigator.vibrate)navigator.vibrate([200,100,200]);
+ document.title='🔔 حجز جديد — '+baseTitle;
+ setTimeout(()=>document.title=baseTitle,15000);}catch(e){}}
 async function api(path,body){const r=await fetch(path,body?{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)}:{});
  const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'مشكلة');return d;}
 async function load(){try{const d=await api('/api/clinic/bookings');
  $('loginForm').style.display='none';$('board').style.display='block';
  $('cap').value=d.settings.daily_capacity;$('avg').value=d.settings.avg_minutes;
  $('ret').value=d.settings.retention_days;$('accepting').checked=!!d.settings.accepting;
+ const ids=new Set(d.bookings.map(b=>b.id));
+ if(knownIds&&d.bookings.some(b=>!knownIds.has(b.id)&&b.status==='waiting'))beep();
+ knownIds=ids;
  const waiting=d.bookings.filter(b=>b.status==='waiting').length;
  $('summary').textContent='تاريخ '+d.date+' — إجمالي '+d.bookings.length+' حجز، في الانتظار '+waiting;
  $('list').innerHTML=d.bookings.map(b=>'<div class="bk'+(b.danger?' danger':'')+'">'+
@@ -428,6 +441,7 @@ $('loginForm').onsubmit=async e=>{e.preventDefault();
  try{await api('/api/clinic/login',{password:$('pw').value});load();}
  catch(err){const el=$('lerr');el.textContent=err.message;el.style.display='block';}};
 $('refresh').onclick=load;
+$('soundBtn').onclick=()=>{beep();$('soundBtn').textContent='🔔 صوت التنبيه شغال';};
 $('callNext').onclick=async()=>{const d=await api('/api/clinic/call-next',{});
  if(d.called)alert('اللي بعده: رقم '+d.called.queue_number+' — '+d.called.child_name);load();};
 $('clearToday').onclick=async()=>{if(confirm('مسح دور النهاردة كله؟')){await api('/api/clinic/clear-today',{});load();}};
@@ -435,7 +449,7 @@ $('saveSettings').onclick=async()=>{await api('/api/clinic/settings',{daily_capa
  avg_minutes:+$('avg').value,retention_days:+$('ret').value,accepting:$('accepting').checked});alert('اتحفظت');load();};
 $('purge').onclick=async()=>{if(confirm('حذف أعراض الحجوزات الأقدم من مدة الاحتفاظ؟')){
  const d=await api('/api/clinic/purge-old',{});alert('اتحذفت أعراض '+d.purged+' حجز');}};
-load();setInterval(()=>{if($('board').style.display!=='none')load();},30000);
+load();setInterval(()=>{if($('board').style.display!=='none')load();},15000);
 </script></body></html>`;
 }
 
